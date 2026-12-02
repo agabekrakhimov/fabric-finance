@@ -1,0 +1,6 @@
+transaction_id,date,category,amount
+t1,2024-01-15,Revenue,1200.00
+t2,2024-01-20,Expense,450.50
+t3,2024-02-02,Revenue,800.00
+t4,2024-02-11,Expense,125.25
+t5,2024-02-18,Expense,74.75
